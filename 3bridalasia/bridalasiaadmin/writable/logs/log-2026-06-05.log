@@ -1,0 +1,372 @@
+CRITICAL - 2026-06-05 09:05:45 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: about.html]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('about.html')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:02:02 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:03:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:03:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:03:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:05:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:06:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:07:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:40:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:44:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 12:48:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/YOUR-BRIDAL-IMAGE.jpg]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'YOUR-BRIDAL-IMAGE.jpg')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 14:16:20 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/assets/BA-1738066566.webp]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'assets', 'BA-1738066566.webp')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 14:16:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/css/assets/BA-1738066566.webp]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'css', 'assets', 'BA-1738066566.webp')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-05 14:16:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "website/404.php"
+[Method: GET, Route: assets/assets/BA-1738066566.webp]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('website/404.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('website/404', [], true)
+ 3 APPPATH\Controllers\Home.php(103): view('website/404', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->all('assets.php', 'assets', 'BA-1738066566.webp')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

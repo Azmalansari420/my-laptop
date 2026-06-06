@@ -1,0 +1,328 @@
+.media-title {
+    font-size: 20px !important;
+}
+
+.media-style2 {
+    position: relative;
+    text-align: center;
+    padding: 60px 0 50px 0;
+    z-index: 1;
+}
+
+.partner-background
+{
+    background: white;
+}
+
+.partner-card{
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    transition: all 0.4s ease;
+}
+
+.partner-card img{
+    width: 100%;
+    display: block;
+    border-radius: 18px;
+    transition: transform 0.5s ease;
+}
+
+.partner-card:hover{
+    box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+    transform: translateY(-5px);
+}
+
+.partner-card:hover img{
+    transform: scale(1.05);
+}
+
+/* Button Style */
+.custom-btn{
+    display: inline-block;
+    padding: 12px 30px;
+    background: #000;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 100%;
+}
+
+.custom-btn:hover{
+    background: #c5a47e; /* Bridal/Luxury feel */
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+
+.event-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.12);
+    transition: all .4s ease;
+    margin: 15px 0;
+}
+
+.event-card img{
+    width: 100%;
+    display: block;
+    border-radius: 22px;
+    transition: transform .6s ease;
+}
+
+.event-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.18);
+}
+
+.event-card:hover img{
+    transform: scale(1.08);
+}
+
+.event-overlay{
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    padding: 15px 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.85);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.event-overlay span{
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+    letter-spacing: .5px;
+}
+
+.event-card a{
+    display:block;
+    text-decoration:none;
+}
+
+.banner-inner1 {
+    padding: 0;
+    background-color: inherit;
+}
+.registration-space
+{
+        padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+
+
+.campaign-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.12);
+    transition: .4s ease;
+}
+
+.campaign-card img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: .6s ease;
+}
+
+.campaign-card:hover img{
+    transform: scale(1.08);
+}
+
+.campaign-card:hover{
+    transform: translateY(-8px);
+}
+
+.campaign-overlay{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 30px;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,.85),
+        rgba(0,0,0,.45),
+        transparent
+    );
+}
+
+.campaign-year{
+    display: inline-block;
+    padding: 8px 18px;
+    background: rgba(255,255,255,.15);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.campaign-title{
+    color: #fff;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.campaign-btn{
+    display: inline-block;
+    padding: 12px 24px;
+    border: 1px solid rgba(255,255,255,.5);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 40px;
+    transition: .3s;
+}
+
+.campaign-btn:hover{
+    background: #fff;
+    color: #000;
+}
+
+}
+.feature-style1 {
+    padding: 0 25px 25px 25px !important;
+}
+.feature-style1 {
+    margin: 0px 0 20px 0;
+}
+
+
+
+
+.video-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.12);
+    transition: all .4s ease;
+    margin-bottom: 25px;
+}
+
+.video-card img{
+    width: 100%;
+    /*height: 320px;*/
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.video-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,0,0,.18);
+}
+
+.video-card:hover img{
+    transform: scale(1.08);
+}
+
+.video-link{
+    display:block;
+    position:relative;
+}
+
+.video-overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(0,0,0,.15);
+}
+
+.play-btn-custom{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#ff0000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+    transition:.3s;
+}
+
+.play-btn-custom i{
+    color:#fff;
+    font-size:42px;
+}
+
+.video-card:hover .play-btn-custom{
+    transform:scale(1.12);
+}
+
+.team-style1 .team-img {
+    border-radius: 0;
+}
+h3.team-name.h4 {
+    margin: 10px 0px 0px;
+}
+
+/*mobile responsive*/
+@media (max-width: 768px) 
+{
+     /*.video-card img{
+        height:260px;
+    }*/
+
+    .play-btn-custom{
+        width:75px;
+        height:75px;
+    }
+
+    .play-btn-custom i{
+        font-size:34px;
+    }
+    .media-style2 .media-title {
+        font-size: 15px;
+    }
+
+        .media-style2 {
+        padding: 50px 0 25px 0;
+    }
+
+    .event-card{
+        border-radius:18px;
+    }
+
+    .event-card img{
+        border-radius:18px;
+    }
+
+    .event-overlay{
+        left:15px;
+        right:15px;
+        bottom:15px;
+        padding:12px 15px;
+    }
+
+    .event-overlay span{
+        font-size:16px;
+    }
+    .campaign-card img{
+        height: 350px;
+    }
+
+    .campaign-title{
+        font-size: 22px;
+    }
+
+}
+
+
